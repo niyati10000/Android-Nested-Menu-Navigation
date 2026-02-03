@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">newpm</string>
+    <string name="action_settings">Settings</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string name="m0">MObile</string>
+    <string name="m1">iphone10</string>
+    <string name="m2">iphone11</string>
+    <string name="m3">iphone12</string>
+    <string name="m4">iphone13</string>
+
+
+    <string name="L0">Laptop</string>
+    <string name="l1">DELL</string>
+    <string name="l2">MAC</string>
+    <string name="l3">ASUS</string>
+    <string name="l4">LENEVO</string>
+
+    <string name="powerbank">POWERBANK</string>
+
+    <string name="cam">camera</string>
+
+    <string name="lorem_ipsum">hello</string>
+</resources>

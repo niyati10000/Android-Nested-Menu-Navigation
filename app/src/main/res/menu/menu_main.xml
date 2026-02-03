@@ -1,0 +1,45 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="com.example.newpm.MainActivity">
+    <item android:title="@string/m0"
+        android:id="@+id/mobile"
+        app:showAsAction="never">
+        <menu>
+            <item android:title="@string/m1"
+                android:id="@+id/iphone10"
+                app:showAsAction="never"/>
+            <item android:title="@string/m2"
+                android:id="@+id/iphone11"
+                app:showAsAction="never"/>
+            <item android:title="@string/m3"
+                android:id="@+id/iphone12"
+                app:showAsAction="never"/>
+        </menu>
+    </item>
+    <item android:title="@string/L0"
+        android:id="@+id/laptop"
+        app:showAsAction="never">
+        <menu>
+            <item android:title="@string/l1"
+                android:id="@+id/dell"
+                app:showAsAction="never"/>
+            <item android:title="@string/l2"
+                android:id="@+id/mac"
+                app:showAsAction="never"/>
+            <item android:title="@string/l3"
+                android:id="@+id/asus"
+                app:showAsAction="never"/>
+        </menu>
+
+    </item>
+    <item android:title="@string/powerbank"
+        android:id="@+id/p1"
+        app:showAsAction="never"/>
+
+
+    <item android:title="@string/cam"
+        app:showAsAction="ifRoom"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:id="@+id/c1"/>
+</menu>
